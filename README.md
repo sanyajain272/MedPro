@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MedPro
 
 MedPro is a modern healthcare web application designed to provide a clean, responsive, and user-friendly interface for managing appointments and medical services.
@@ -23,3 +24,6 @@ MedPro is a modern healthcare web application designed to provide a clean, respo
 ## Developer
 
 Sanya Jain
+=======
+# MedPro
+>>>>>>> 7512380f2df3fd1e9e0859ed85ac38316f59aaf5
